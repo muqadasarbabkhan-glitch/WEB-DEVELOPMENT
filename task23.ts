@@ -1,0 +1,17 @@
+const car23 = "subaru";
+console.log("Is car == 'subaru'? I predict True.");
+console.log(car23 == "subaru");
+console.log("Is car == 'toyota'? I predict False.");
+console.log(car23 == "toyota");
+console.log("Is car != 'honda'? I predict True.");
+console.log(car23 != "honda");
+console.log("Is car.toLowerCase() == 'subaru'? I predict True.");
+console.log(car23.toLowerCase() == "subaru");
+console.log("Is car.length > 4? I predict False.");
+console.log(car23.length > 4);
+console.log("Is car === 'subaru'? I predict True.");
+console.log(car23 === "subaru");
+console.log("Is car !== 'subaru'? I predict False.");
+console.log(car23 !== "subaru");
+console.log("Is car == 'SUBARU'? I predict False.");
+console.log(car23 == "SUBARU");

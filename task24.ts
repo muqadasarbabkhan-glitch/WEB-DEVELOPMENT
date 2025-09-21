@@ -1,0 +1,16 @@
+const fruit24 = "Apple";
+console.log(fruit24 == "Apple");
+console.log(fruit24 != "Banana");
+console.log(fruit24.toLowerCase() == "apple");
+const num24 = 8;
+console.log(num24 == 8);
+console.log(num24 != 5);
+console.log(num24 > 5);
+console.log(num24 < 10);
+console.log(num24 >= 8);
+console.log(num24 <= 9);
+console.log((num24 > 4) && (num24 < 20));
+console.log((num24 < 4) || (num24 > 10));
+const basket24 = ["Apple","Orange","Grapes"];
+console.log(basket24.includes("Orange"));
+console.log(!basket24.includes("Banana"));

@@ -1,0 +1,14 @@
+const places18: string[] = ["Cairo", "Lisbon", "Tokyo", "Zurich", "Bangkok"];
+console.log("Original order:", places18);
+console.log("Alphabetical (temporary):", [...places18].sort());
+console.log("Still original:", places18);
+console.log("Reverse alphabetical (temporary):", [...places18].sort().reverse());
+console.log("Still original:", places18);
+places18.reverse();
+console.log("Reversed order:", places18);
+places18.reverse();
+console.log("Back to original:", places18);
+places18.sort();
+console.log("Sorted alphabetical:", places18);
+places18.sort((a,b)=>b.localeCompare(a));
+console.log("Sorted reverse alphabetically:", places18);
